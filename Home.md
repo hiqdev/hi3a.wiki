@@ -5,7 +5,16 @@ Hi3a is AAA server providing OAuth2, ABAC and logging
 - [ABAC](http://en.wikipedia.org/wiki/Attribute-based_access_control) - Attribute Based Access Control
 - [OAuth2](http://oauth.net/2/) - Authorization protocol
 
-What you need to know:
+### What you need to know:
+
 - it is created as part of [HiPanel](https://hipanel.com) project
 - written in PHP using yii2 framework
 - uses Brent Shaffer's oauth2 library
+
+### Installation
+
+Through composer
+
+### Other
+
+- [[Client part]]
