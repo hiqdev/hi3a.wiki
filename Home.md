@@ -14,8 +14,9 @@ Hi3a is AAA server providing OAuth2, ABAC and logging
 
 ### Installation
 
-Through composer
+As usual, [through composer](https://getcomposer.org).
 
-### Other
+### Quick start
 
-- [[Client part]]
+### Usage
+
