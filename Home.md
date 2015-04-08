@@ -1,5 +1,5 @@
 Hi3a is AAA server providing OAuth2, ABAC and logging
-=====================================================
+-----------------------------------------------------
 
 - **AAA** - Authentication, Authorization and Audit
 - [ABAC](http://en.wikipedia.org/wiki/Attribute-based_access_control) - Attribute Based Access Control
